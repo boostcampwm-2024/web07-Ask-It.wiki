@@ -11,7 +11,7 @@
 - [2024.10.28](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9-(10.28))
 - [2024.10.29](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%ED%9A%8C%EC%9D%98-(10.29))
 - [2024.10.30](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%ED%9A%8C%EC%9D%98-(10.30))
-- [2024.10.31]()
+- [2024.10.31](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%ED%9A%8C%EC%9D%98-(10.31))
 
 ## 스크럼
 
