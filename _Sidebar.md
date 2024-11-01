@@ -1,6 +1,6 @@
 ## 소개
 - [프로젝트 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki)
-- [팀원소개]()
+- [팀원 소개]()
 
 ## 규칙
 - [그라운드룰]()
