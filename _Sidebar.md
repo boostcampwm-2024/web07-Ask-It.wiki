@@ -21,3 +21,4 @@
 
 ## 메모장
 - [목표를 세우는 방법](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%5B%EC%A0%95%EB%AF%BC%5D-%E2%80%90-%EB%AA%A9%ED%91%9C%EB%A5%BC-%EC%84%B8%EC%9A%B0%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [SSE & WebSocket](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/SSE-&-WebSocket)
