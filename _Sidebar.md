@@ -18,3 +18,5 @@
 - [2024.11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.01))
 
 ## 개발 기록
+
+## 메모장
