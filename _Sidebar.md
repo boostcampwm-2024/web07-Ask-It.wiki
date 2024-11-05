@@ -6,19 +6,19 @@
 - [그라운드 룰](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## 회의록
-- [2024.10.25](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%82%AC%EC%A0%84-%ED%9A%8C%EC%9D%98-(10.25))
-- [2024.10.28](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9-(10.28))
-- [2024.10.29](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.29))
-- [2024.10.30](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.30))
-- [2024.10.31](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.31))
-- [2024.11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(11.01))
-- [2024.11.04 (개발 환경 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-(11.04))
-- [2024.11.05 (ERD, API 설계, 파트 분배)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-ERD,-API-%EC%84%A4%EA%B3%84,-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0-(11.05))
+- [10.25](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%82%AC%EC%A0%84-%ED%9A%8C%EC%9D%98-(10.25))
+- [10.28](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9-(10.28))
+- [10.29](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.29))
+- [10.30](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.30))
+- [10.31](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(10.31))
+- [11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98-(11.01))
+- [11.04 (개발 환경 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-(11.04))
+- [11.05 (ERD, API 설계, 파트 분배)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-ERD,-API-%EC%84%A4%EA%B3%84,-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0-(11.05))
 
 ## 스크럼
 
 ## 그룹 회고
-- [2024.11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.01))
+- [11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.01))
 
 ## 개발 기록
 
