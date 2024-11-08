@@ -15,7 +15,7 @@
 - [11.04 (개발 환경 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-(11.04))
 - [11.05 (ERD, API 설계, 파트 분배)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-ERD,-API-%EC%84%A4%EA%B3%84,-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0-(11.05))
 - [11.06 (브랜치 전략)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-(11.06))
-- [11.07 (브랜치 네이밍, PR 이슈 작성)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%84%A4%EC%9D%B4%EB%B0%8D---PR-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1-(11.07))
+- [11.07 (브랜치 네이밍, PR 이슈 작성)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%84%A4%EC%9D%B4%EB%B0%8D,-PR-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1-(11.07))
 
 ## 스크럼
 - [11.06](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-(11.06))
