@@ -19,7 +19,7 @@
 - [11.07 (브랜치 네이밍, PR 이슈 작성)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%84%A4%EC%9D%B4%EB%B0%8D,-PR-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1-(11.07))
 - [11.09 (세션 및 토큰 발급 방식)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EC%84%B8%EC%85%98-%EB%B0%8F-%ED%86%A0%ED%81%B0-%EB%B0%9C%EA%B8%89-%EB%B0%A9%EC%8B%9D-(11.09))
 - [11.12 (세션id를 uuid로 url에 노출)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:--%EC%84%B8%EC%85%98id%EB%A5%BC-uuid%EB%A1%9C-%ED%95%B4%EB%8F%84-%EB%90%98%EB%8A%94%EA%B0%80-(11.12))
-- [11.13 (정책 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EA%B8%B0%ED%9A%8D-%EA%B5%AC%EC%B2%B4-%EC%84%A4%EC%A0%95-(11.13))
+- [11.13 (정책 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-(11.13))
 
 ## 스크럼
 - [11.06](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-(11.06))
