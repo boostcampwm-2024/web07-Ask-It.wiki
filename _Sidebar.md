@@ -32,7 +32,7 @@
 ## 그룹 회고
 - [11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.01))
 - [11.08](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.08))
-- [11.15](https://mango-seahorse-2f0.notion.site/11-15-13f73e4ec58f80ac8fbfc3f9193d344c?pvs=4)
+- [11.15](https://mango-seahorse-2f0.notion.site/11-15-13f73e4ec58f806cadc2c011389e9880?pvs=4)
 
 ## 메모장
 - [목표를 세우는 방법](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%AA%A9%ED%91%9C%EB%A5%BC-%EC%84%B8%EC%9A%B0%EB%8A%94-%EB%B0%A9%EB%B2%95)
