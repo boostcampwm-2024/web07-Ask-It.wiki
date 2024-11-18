@@ -20,6 +20,7 @@
 - [11.09 (세션 및 토큰 발급 방식)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EC%84%B8%EC%85%98-%EB%B0%8F-%ED%86%A0%ED%81%B0-%EB%B0%9C%EA%B8%89-%EB%B0%A9%EC%8B%9D-(11.09))
 - [11.12 (세션id를 uuid로 url에 노출)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:--%EC%84%B8%EC%85%98id%EB%A5%BC-uuid%EB%A1%9C-%ED%95%B4%EB%8F%84-%EB%90%98%EB%8A%94%EA%B0%80-(11.12))
 - [11.13 (정책 설정)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-(11.13))
+- [11.18 (주간 목표, 응답 형식 수정, 로거 도입)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EC%9D%98:-%EB%8D%B0%EB%AA%A8-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D,-%EB%A1%9C%EA%B1%B0-%EA%B4%80%EB%A0%A8-%EB%85%BC%EC%9D%98-(11.18))
 
 ## 스크럼
 - [11.06](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-(11.06))
