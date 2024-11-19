@@ -29,6 +29,7 @@
 - [11.12](https://mango-seahorse-2f0.notion.site/11-12-aeb8157ad887434282212c55a3370d72?pvs=4)
 - [11.13](https://mango-seahorse-2f0.notion.site/11-13-e4588e1b61aa4c84a7b028d5212d7891?pvs=4)
 - [11.14](https://mango-seahorse-2f0.notion.site/11-14-13e73e4ec58f802797f3d498bbcb3786?pvs=4)
+- [11.19](https://mango-seahorse-2f0.notion.site/11-19-7d8f403f67a141c298fa2c0894ab7b9c?pvs=4)
 
 ## 그룹 회고
 - [11.01](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%9A%8C%EA%B3%A0-(11.01))
