@@ -11,7 +11,8 @@
 ## 📂 개발 기록
 
 ### 🛠️ COMMON
-
+- [HTTP와 WebSocket을 사용한 하이브리드 통신](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/HTTP%EC%99%80-WebSocket%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%ED%86%B5%EC%8B%A0)
+- [Git Flow에서 Github Flow로의 전환](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Git-Flow%EC%97%90%EC%84%9C-Github-Flow%EB%A1%9C%EC%9D%98-%EC%A0%84%ED%99%98)
 ### 🛠️ INFRA
 - [CD 파이프라인 구축](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/CD-파이프라인-설계-및-인프라-구축)
 - [Nginx 설정](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Nginx-설정)
@@ -30,7 +31,7 @@
 - [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
 - [세션 토큰을 통한 익명 유저관리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%84%B8%EC%85%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B5%EB%AA%85-%EC%9C%A0%EC%A0%80%EA%B4%80%EB%A6%AC)
 - [댓글 삭제(소프트 딜리트)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C(%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8))
-- [Git Flow에서 Github Flow로의 전환](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Git-Flow%EC%97%90%EC%84%9C-Github-Flow%EB%A1%9C%EC%9D%98-%EC%A0%84%ED%99%98)
+
 ## 📅 회의록
 
 - 📅 [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
