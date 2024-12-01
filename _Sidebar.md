@@ -14,6 +14,7 @@
 
 ### 🛠️ INFRA
 - [CD 파이프라인 구축](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/CD-파이프라인-설계-및-인프라-구축)
+- [Nginx 설정](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Nginx-설정)
 
 ### 💻 FE
 
