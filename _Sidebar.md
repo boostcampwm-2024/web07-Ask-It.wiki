@@ -18,6 +18,7 @@
 
 - [useModal](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/useModal)
 - [로그인 관련 토큰 관리 전략](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B4%80%EB%A0%A8-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
+- [실시간 데이터 처리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B2%98%EB%A6%AC-(%EB%B6%80%EC%A0%9C:-Zustand%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0))
 
 ### BE
 
