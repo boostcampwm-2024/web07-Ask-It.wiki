@@ -10,6 +10,9 @@
 
 ## 📂 개발 기록
 
+### 🤝 CULTURE
+- [협업 문화](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%98%91%EC%97%85-%EB%AC%B8%ED%99%94)
+
 ### 🛠️ COMMON
 - [HTTP와 WebSocket을 사용한 하이브리드 통신](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/HTTP%EC%99%80-WebSocket%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%ED%86%B5%EC%8B%A0)
 - [Git Flow에서 Github Flow로의 전환](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Git-Flow%EC%97%90%EC%84%9C-Github-Flow%EB%A1%9C%EC%9D%98-%EC%A0%84%ED%99%98)
@@ -27,11 +30,14 @@
 - [Debouncing / Throttling](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Debouncing---Throttling)
 
 ### 💻 BE
+- [Prisma, PostgreSQL 선택의 이유](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Prisma,-PostgreSQL-%EC%84%A0%ED%83%9D%EC%9D%98-%EC%9D%B4%EC%9C%A0)
+- [세션 토큰을 통한 익명 유저관리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%84%B8%EC%85%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B5%EB%AA%85-%EC%9C%A0%EC%A0%80%EA%B4%80%EB%A6%AC)
+- [로그인](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [NestJS 요청 응답 처리 파이프라인](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/NestJS-%EC%9A%94%EC%B2%AD-%EC%9D%91%EB%8B%B5-%EC%B2%98%EB%A6%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+- [댓글 삭제(소프트 딜리트)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C(%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8))
 - [동일 토큰 중복 접속 제한](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/동일-토큰-중복-접속-제한)
 - [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
-- [세션 토큰을 통한 익명 유저관리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%84%B8%EC%85%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B5%EB%AA%85-%EC%9C%A0%EC%A0%80%EA%B4%80%EB%A6%AC)
-- [댓글 삭제(소프트 딜리트)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C(%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8))
-- [Prisma, PostgreSQL 선택의 이유](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Prisma,-PostgreSQL-%EC%84%A0%ED%83%9D%EC%9D%98-%EC%9D%B4%EC%9C%A0)
+- [E2E 테스트를위한 Postman 도전기](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/E2E-test%EB%A5%BC-%EC%9C%84%ED%95%9C-Postman-%EB%8F%84%EC%A0%84%EA%B8%B0)
 
 ## 📅 회의록
 
