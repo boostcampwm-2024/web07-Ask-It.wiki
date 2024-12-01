@@ -27,6 +27,7 @@
 
 ### 💻 BE
 - [동일 토큰 중복 접속 제한](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/동일-토큰-중복-접속-제한)
+- [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
 ## 📅 회의록
 
 - 📅 [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
