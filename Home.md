@@ -27,7 +27,8 @@ Slido에서는 마스터만 질문에 답변할 수 있어 다양한 의견을 �
 
 ## 더 알아보기
 
-- 회의록이나 스크럼 등의 자세한 내용은 [노션 링크](https://mango-seahorse-2f0.notion.site/_web07-12a73e4ec58f8001bbdcf7dec6e8be71)를 확인해주세요.
+- 회의록이나 스크럼, 그룹회고 등의 자세한 내용은 [노션 링크](https://mango-seahorse-2f0.notion.site/_web07-12a73e4ec58f8001bbdcf7dec6e8be71)를 확인해주세요.
+  - 사이드바에서도 링크를 통해 확인하실 수 있습니다.
 - 기술적인 고민 사항들은 사이드바에서 확인하실 수 있습니다.
 
 
