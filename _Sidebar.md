@@ -29,6 +29,7 @@
 - [동일 토큰 중복 접속 제한](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/동일-토큰-중복-접속-제한)
 - [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
 - [세션 토큰을 통한 익명 유저관리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%84%B8%EC%85%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B5%EB%AA%85-%EC%9C%A0%EC%A0%80%EA%B4%80%EB%A6%AC)
+- [댓글 삭제(소프트 딜리트)](https://www.notion.so/621beeaa467741afa33147b5d8fa7b60)
 ## 📅 회의록
 
 - 📅 [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
