@@ -21,6 +21,7 @@
 - [실시간 데이터 처리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B2%98%EB%A6%AC-(%EB%B6%80%EC%A0%9C:-Zustand%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0))
 - [Zod](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Zod)
 - [‘Ask-It’의 TanStack Query](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%E2%80%98Ask%E2%80%90It%E2%80%99%EC%9D%98-TanStack-Query)
+- [Debouncing / Throttling](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Debouncing---Throttling)
 
 ### BE
 
