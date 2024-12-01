@@ -1,20 +1,20 @@
-## 소개
+## 📖 소개
 
-- [프로젝트 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki)
-- [팀 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- [기획서](https://www.figma.com/design/5Esz5UYIesZCy79vifOdBg/Ask-it?node-id=284-44&node-type=canvas&t=kqGKRGUpMQMrFuYQ-0)
+- 📌 [프로젝트 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki)
+- 👥 [팀 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- 📝 [기획서](https://www.figma.com/design/5Esz5UYIesZCy79vifOdBg/Ask-it?node-id=284-44&node-type=canvas&t=kqGKRGUpMQMrFuYQ-0)
 
-## 규칙
+## ⚖️ 규칙
 
-- [그라운드 룰](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- ⚖️ [그라운드 룰](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-## 개발 기록
+## 📂 개발 기록
 
-### COMMON
+### 🛠️ COMMON
 
-### INFRA
+### 🛠️ INFRA
 
-### FE
+### 💻 FE
 
 - [useModal](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/useModal)
 - [로그인 관련 토큰 관리 전략](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B4%80%EB%A0%A8-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
@@ -23,21 +23,21 @@
 - [‘Ask-It’의 TanStack Query](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%E2%80%98Ask%E2%80%90It%E2%80%99%EC%9D%98-TanStack-Query)
 - [Debouncing / Throttling](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Debouncing---Throttling)
 
-### BE
+### 💻 BE
 
-## 회의록
+## 📅 회의록
 
-- [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
+- 📅 [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
 
-## 스크럼
+## ✅ 스크럼
 
-- [스크럼 일지](https://mango-seahorse-2f0.notion.site/95e67bf9f90442e7897c06f8b007935a)
+- ✅ [스크럼 일지](https://mango-seahorse-2f0.notion.site/95e67bf9f90442e7897c06f8b007935a)
 
-## 그룹 회고
+## 🔄 그룹 회고
 
-- [그롭 회고](https://mango-seahorse-2f0.notion.site/13f73e4ec58f805c8498d87acc93c723?pvs=74)
+- 🔄 [그롭 회고](https://mango-seahorse-2f0.notion.site/13f73e4ec58f805c8498d87acc93c723?pvs=74)
 
-## 메모장
+## 📝 메모장
 
-- [목표를 세우는 방법](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%AA%A9%ED%91%9C%EB%A5%BC-%EC%84%B8%EC%9A%B0%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- 🎯 [목표를 세우는 방법](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%AA%A9%ED%91%9C%EB%A5%BC-%EC%84%B8%EC%9A%B0%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [SSE & WebSocket](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/SSE-&-WebSocket)
