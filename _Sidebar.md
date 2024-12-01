@@ -6,6 +6,16 @@
 ## 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
+## 개발 기록
+
+### COMMON
+
+### INFRA
+
+### FE
+
+### BE
+
 ## 회의록
 - [10.25](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%82%AC%EC%A0%84-%ED%9A%8C%EC%9D%98-(10.25))
 - [10.28](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9-(10.28))
