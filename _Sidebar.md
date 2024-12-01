@@ -31,6 +31,7 @@
 - [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
 - [세션 토큰을 통한 익명 유저관리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EC%84%B8%EC%85%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B5%EB%AA%85-%EC%9C%A0%EC%A0%80%EA%B4%80%EB%A6%AC)
 - [댓글 삭제(소프트 딜리트)](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C(%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8))
+- [Prisma, PostgreSQL 선택의 이유](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Prisma,-PostgreSQL-%EC%84%A0%ED%83%9D%EC%9D%98-%EC%9D%B4%EC%9C%A0)
 
 ## 📅 회의록
 
