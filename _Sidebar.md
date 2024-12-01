@@ -13,9 +13,10 @@
 ### 🤝 CULTURE
 - [협업 문화](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%98%91%EC%97%85-%EB%AC%B8%ED%99%94)
 
-### 🛠️ COMMON
+### ⚙️ COMMON
 - [HTTP와 WebSocket을 사용한 하이브리드 통신](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/HTTP%EC%99%80-WebSocket%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%ED%86%B5%EC%8B%A0)
 - [Git Flow에서 Github Flow로의 전환](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Git-Flow%EC%97%90%EC%84%9C-Github-Flow%EB%A1%9C%EC%9D%98-%EC%A0%84%ED%99%98)
+
 ### 🛠️ INFRA
 - [CD 파이프라인 구축](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/CD-파이프라인-설계-및-인프라-구축)
 - [Nginx 설정](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/Nginx-설정)
