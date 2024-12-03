@@ -42,7 +42,7 @@ export class HttpLoggerMiddleware implements NestMiddleware {
     const formattedIp = clientIp === '::1' ? '127.0.0.1' : clientIp; // IPv6 루프백 변환
     const startTime = Date.now();
 
-		//응답 완료 시점에 로그 기록
+    //응답 완료 시점에 로그 기록
     res.on('finish', () => {
       const { statusCode } = res;
       const contentLength = res.get('content-length');
