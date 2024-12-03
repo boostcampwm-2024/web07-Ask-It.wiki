@@ -119,7 +119,7 @@ export class TransformInterceptor implements NestInterceptor {
 }
 ```
 
-구현 이후에 `type: success`를 응답으로 보내는 것이 불필요하다고 판단되어 응답 형식을 변경해야 하는 상황이 발생했습니다. 하지만 Interceptor를 사용했기에 모든 컨트롤러를 수정하지 않고도 한 곳의 변경만으로 쉽게 해결할 수 있었습니다.
+구현 이후에 `type: success`를 응답으로 보내는 것이 불필요하다고 판단되어 응답 형식을 변경해야 하는 상황이 발생했습니다. 하지만 Interceptor를 사용했기에 모든 컨트롤러를 수정하지 않고도 Interceptor 한 곳의 변경만으로 쉽게 해결할 수 있었습니다.
 
 ### 4. 체계적인 예외 처리를 위한 Exception Filters 구현
 
