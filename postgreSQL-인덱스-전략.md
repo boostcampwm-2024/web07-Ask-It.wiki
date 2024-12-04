@@ -5,7 +5,28 @@
 
 ## 🧩 **배경 및 필요성**
 
-채팅 애플리케이션의 메시지 조회 API에서 성능 이슈가 발견되었습니다. 주요 조회 쿼리는 다음과 같았습니다:
+채팅 애플리케이션의 메시지 조회 API에서 성능 이슈가 발견되었습니다.
+
+### 테이블 구조
+
+채팅 메시지를 저장하는 "Chatting" 테이블의 구조는 다음과 같습니다:
+
+```sql
+CREATE TABLE "Chatting" (
+    chatting_id INTEGER PRIMARY KEY,
+    create_user_token TEXT NOT NULL,
+    body TEXT NOT NULL,
+    created_at TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    session_id TEXT NOT NULL,
+
+    FOREIGN KEY (create_user_token) REFERENCES "UserSessionToken"(token),
+    FOREIGN KEY (session_id) REFERENCES "Session"(session_id)
+);
+```
+
+이 테이블에서 session_id는 세션을 참조하는 외래 키(FK)로, 각 채팅 메시지가 어떤 세션에 속하는지를 나타냅니다.
+
+주요 조회 쿼리는 다음과 같았습니다:
 
 ```sql
 SELECT *
@@ -63,6 +84,8 @@ Limit (cost=0.56..83.19 rows=20 width=100)
 Planning Time: 9.548 ms
 Execution Time: 2.418 ms
 ```
+
+이전의 Bitmap Index Scan 방식은 조건에 맞는 레코드들의 위치를 비트맵으로 메모리에 저장한 후 이를 다시 정렬하는 과정이 필요했습니다. 반면 복합 인덱스를 통한 Index Scan Backward는 이미 정렬된 인덱스를 역순으로 직접 스캔하면서 필요한 레코드만 즉시 가져올 수 있어 추가적인 정렬 작업이 필요 없습니다. 이는 특히 LIMIT과 OFFSET이 있는 페이지네이션 쿼리에서 큰 성능 향상을 가져옵니다.
 
 ### 4. 쓰기 성능 영향 분석
 
