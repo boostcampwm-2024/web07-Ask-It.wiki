@@ -91,7 +91,9 @@ Execution Time: 2.418 ms
 
 ### 4. 쓰기 성능 영향 분석
 
-일반적으로 인덱스 추가는 쓰기 성능을 저하시킬 것으로 예상되나, FK 제약조건 검사에 인덱스가 활용되어 오히려 성능이 개선되었습니다:
+일반적으로 인덱스 추가는 쓰기 성능을 저하시킬 것으로 예상되나, 이 경우 오히려 성능이 개선되었습니다. 이는 PostgreSQL이 외래 키(FK) 제약조건을 검사할 때 인덱스를 활용하기 때문입니다.
+
+모든 INSERT 작업에서 PostgreSQL은 session_id가 Session 테이블의 유효한 id를 참조하는지, 그리고 create_user_token이 UserSessionToken 테이블의 유효한 token을 참조하는지 확인해야 합니다. 인덱스가 없을 경우 이 검사를 위해 전체 테이블 스캔이 필요할 수 있으나, 인덱스가 있으면 빠르게 검증이 가능합니다.
 
 인덱스 적용 전:
 
@@ -110,6 +112,9 @@ Trigger for constraint Chatting_session_id_fkey: time=0.232 calls=1
 Planning Time: 0.027 ms
 Execution Time: 3.416 ms
 ```
+
+두 번째 줄의 "Trigger for constraint"는 PostgreSQL이 FK 제약조건을 검사하는 내부 트리거의 실행 정보를 보여줍니다. time=31.544는 이 FK 검사에 31.544 밀리초가 걸렸다는 의미이고, calls=1은 이 검사가 한 번 실행되었다는 의미입니다. 인덱스 적용 후에는 이 검사 시간이 0.232ms로 크게 감소했음을 확인할 수 있습니다.
+
 
 ## 📈 **결과 및 성과**
 
