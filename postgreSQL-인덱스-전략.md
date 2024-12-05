@@ -126,7 +126,6 @@ Execution Time: 3.416 ms
 
 이러한 결과를 바탕으로 다음과 같은 인덱스 전략을 수립했습니다:
 
-1. `@@index([sessionId])`: 기본 세션 조회용 인덱스
-2. `@@index([sessionId, chattingId(Sort.Desc)])`: 정렬된 페이지네이션을 위한 최적화 인덱스
+`@@index([sessionId, chattingId(Sort.Desc)])`: 정렬된 페이지네이션을 위한 최적화 인덱스
 
 이번 성능 개선 과정을 통해 실제 측정을 통한 검증의 중요성을 재확인할 수 있었습니다. 특히 인덱스가 FK 제약조건 검사 성능에도 긍정적인 영향을 미친다는 점은 주목할 만한 발견이었습니다.
