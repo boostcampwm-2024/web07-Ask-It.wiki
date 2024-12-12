@@ -35,8 +35,7 @@ SELECT *
 FROM "Chatting"
 WHERE "session_id" = $1
 ORDER BY "chatting_id" DESC
-LIMIT 20
-OFFSET 10;
+LIMIT 20;
 ```
 
 ## 🗺️ 문제 해결 과정
