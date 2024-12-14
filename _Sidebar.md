@@ -41,7 +41,7 @@
 - [멀티 호스트 지원](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/멀티-호스트-지원)
 - [E2E 테스트를위한 Postman 도전기](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/E2E-test%EB%A5%BC-%EC%9C%84%ED%95%9C-Postman-%EB%8F%84%EC%A0%84%EA%B8%B0)
 - [postgreSQL 인덱스 전략](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/postgreSQL-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%A0%84%EB%9E%B5)
-- [HTTP/Socket 서버 분리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/HTTP-Socket-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC)
+- [HTTP/Socket 서버 분리](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/HTTP,-Socket-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC)
 
 ## 📅 회의록
 
