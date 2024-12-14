@@ -1,6 +1,6 @@
 ## 📄 HTTP와 WebSocket을 사용한 하이브리드 통신
 
-- HTTP와 WebSocket을 하이브리드 한 통신 방법 사용 배경을 설명합니다.
+- HTTP와 WebSocket을 하이브리드한 통신 방법 사용 배경을 설명합니다.
 - 하이브리드 통신 방법을 사용함으로서 얻은 성과에 대해 설명합니다.
 
 ## 🧩 **배경 및 필요성**
@@ -38,6 +38,10 @@
 | 사용 사례 | 실시간성이 낮은 데이터의 갱신 | 주식 가격 갱신 등의 단순한 단방향 실시간 알림 | 채팅 |
 
 ## 🗺️ 문제 해결 과정
+
+### 0. 하이브리드 통신 설계
+
+![image](https://github.com/user-attachments/assets/68c2670d-ef6a-4ba1-9e8d-54da35840704)
 
 ### 1. createEventBroadCaster 함수 정의
 
