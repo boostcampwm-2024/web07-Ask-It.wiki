@@ -47,9 +47,28 @@ HTTP와 Socket 서버 분리 시 기존 코드의 변경을 최소화하기 위�
     const event = SOCKET_EVENTS.QUESTION_CREATED;
     await requestSocket({ sessionId, token, event, content: resultForOther });
     ```
-    
+### 3. server/main.ts의 bootstrap 시작점 수정
 
-### 3. PM2 설정
+```ts
+if (args.includes('http')) {
+  bootstrap(Number(process.env.API_SERVER_PORT ?? '3000'));
+} else if (args.includes('ws')) {
+  bootstrap(Number(process.env.SOCKET_SERVER_PORT ?? '4000'));
+}
+
+```
+
+### 4. package.json 스크립트 추가
+
+```js
+  "scripts": {
+    //중략
+    "start:prod:http": "node dist/main http",
+    "start:prod:ws": "node dist/main ws",
+  },
+```
+
+### 5. PM2 설정
 
 ```jsx
 module.exports = {
@@ -72,7 +91,7 @@ module.exports = {
 };
 ```
 
-### 4. GitHub Actions 배포 자동화
+### 6. GitHub Actions 배포 자동화
 
 ```yaml
 # pm2로 기존 프로세스 종료 및 새 프로세스 시작
