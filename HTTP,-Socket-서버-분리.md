@@ -19,7 +19,8 @@
 
 ### 1. 설계
 
-![image](https://github.com/user-attachments/assets/202cb283-0f90-4e33-b774-4f0d903a8758)
+![image](https://github.com/user-attachments/assets/ae627861-7ac1-4571-a9ac-5337c4db9897)
+
 
 - Client1이 질문을 생성하면 HTTP 서버가 응답을 주고, Socket 서버에 브로드캐스트를 요청합니다.
 - Socket 서버는 연결된 Client2, Client3에게 실시간으로 이벤트를 전달합니다.
