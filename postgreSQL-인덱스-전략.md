@@ -64,7 +64,6 @@ Limit (cost=143.24..143.29 rows=20 width=100)
   -> Sort (cost=143.24..143.32 rows=35 width=100)
     -> Bitmap Heap Scan on "Chatting"
       -> Bitmap Index Scan on "Chatting_session_id_idx"
-Planning: Buffers: shared hit=98 read=24
 Planning Time: 23.577 ms
 Execution Time: 2.029 ms
 ```
