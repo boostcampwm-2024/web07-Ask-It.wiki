@@ -33,7 +33,7 @@ CREATE TABLE "Chatting" (
 ```sql
 SELECT *
 FROM "Chatting"
-WHERE "session_id" = $1
+WHERE "session_id" = 'abcdefg' AND "chatting_id" < 100
 ORDER BY "chatting_id" DESC
 LIMIT 20;
 ```
