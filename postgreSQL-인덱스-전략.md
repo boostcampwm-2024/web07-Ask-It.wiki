@@ -89,29 +89,43 @@ Execution Time: 2.418 ms
 
 ### 4. 쓰기 성능 영향 분석
 
-일반적으로 인덱스 추가는 쓰기 성능을 저하시킬 것으로 예상되나, 이 경우 오히려 성능이 개선되었습니다. 이는 PostgreSQL이 외래 키(FK) 제약조건을 검사할 때 인덱스를 활용하기 때문입니다.
+일반적으로 인덱스 추가는 쓰기 성능의 저하를 일으킬 것으로 예상됩니다. 그러나 이 경우 쓰기 성능에 악영향을 크게 주지 않음을 확인했습니다.
 
-모든 INSERT 작업에서 PostgreSQL은 session_id가 Session 테이블의 유효한 id를 참조하는지, 그리고 create_user_token이 UserSessionToken 테이블의 유효한 token을 참조하는지 확인해야 합니다. 인덱스가 없을 경우 이 검사를 위해 전체 테이블 스캔이 필요할 수 있으나, 인덱스가 있으면 빠르게 검증이 가능합니다.
-
-인덱스 적용 전:
+다음과 같은 쿼리문을 토대로 인덱스가 없는 경우와 있는 경우에 대한 쓰기 성능을 비교했습니다.
 
 ```sql
-"Insert on ""Chatting"" (actual time=9.861..9.864 rows=1 loops=1)
-Trigger for constraint Chatting_session_id_fkey: time=31.544 calls=1
-Planning Time: 0.764 ms
-Execution Time: 46.132 ms
+EXPLAIN ANALYZE 
+INSERT INTO "Chatting" (create_user_token, body, session_id)
+VALUES (
+    '17b1e554-3621-426f-bc73-04543ebb375c',
+    'Hello, this is a test message',
+    '7f6316be-e44a-4d2e-b004-862c3b3c5951'
+);
 ```
-
-인덱스 적용 후:
 
 ```sql
-"Insert on ""Chatting"" (actual time=0.131..0.132 rows=1 loops=1)
-Trigger for constraint Chatting_session_id_fkey: time=0.232 calls=1
-Planning Time: 0.027 ms
-Execution Time: 3.416 ms
+#인덱스 없음
+ Insert on "Chatting"  (cost=0.00..0.02 rows=0 width=0) (actual time=2.277..2.277 rows=0 loops=1)
+   ->  Result  (cost=0.00..0.02 rows=1 width=108) (actual time=0.764..0.764 rows=1 loops=1)
+ Planning Time: 1.746 ms
+ Trigger for constraint Chatting_session_id_fkey: time=10.179 calls=1
+ Trigger for constraint Chatting_create_user_token_fkey: time=2.048 calls=1
+ Execution Time: 14.587 ms
+(6 rows)
 ```
 
-두 번째 줄의 "Trigger for constraint"는 PostgreSQL이 FK 제약조건을 검사하는 내부 트리거의 실행 정보를 보여줍니다. time=31.544는 이 FK 검사에 31.544 밀리초가 걸렸다는 의미이고, calls=1은 이 검사가 한 번 실행되었다는 의미입니다. 인덱스 적용 후에는 이 검사 시간이 0.232ms로 크게 감소했음을 확인할 수 있습니다.
+```sql
+#복합 인덱스
+ Insert on "Chatting"  (cost=0.00..0.02 rows=0 width=0) (actual time=3.773..3.773 rows=0 loops=1)
+   ->  Result  (cost=0.00..0.02 rows=1 width=108) (actual time=0.483..0.483 rows=1 loops=1)
+ Planning Time: 1.262 ms
+ Trigger for constraint Chatting_session_id_fkey: time=6.868 calls=1
+ Trigger for constraint Chatting_create_user_token_fkey: time=2.303 calls=1
+ Execution Time: 12.999 ms
+(6 rows)
+```
+
+인덱스가 없는 경우 약 14ms, 있는 경우는 약 13ms로 유의미한 차이가 발생하지 않았습니다.
 
 
 ## 📈 **결과 및 성과**
@@ -119,11 +133,10 @@ Execution Time: 3.416 ms
 성능 개선 결과:
 
 1. 읽기 성능: 5708ms → 2ms로 개선
-2. 쓰기 성능: 46ms → 3ms로 개선
-3. 실행 계획: 4단계에서 2단계로 단순화
+2. 실행 계획: 4단계에서 2단계로 단순화
 
 이러한 결과를 바탕으로 다음과 같은 인덱스 전략을 수립했습니다:
 
 `@@index([sessionId, chattingId(Sort.Desc)])`: 정렬된 페이지네이션을 위한 최적화 인덱스
 
-이번 성능 개선 과정을 통해 실제 측정을 통한 검증의 중요성을 재확인할 수 있었습니다. 특히 인덱스가 FK 제약조건 검사 성능에도 긍정적인 영향을 미친다는 점은 주목할 만한 발견이었습니다.
+이번 성능 개선 과정을 통해 실제 측정을 통한 검증의 중요성을 재확인할 수 있었습니다.
